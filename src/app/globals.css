@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-sans text-white bg-dark-900 antialiased overflow-x-hidden; }
+  img { @apply max-w-full h-auto block; }
+  h1, h2, h3, h4, h5, h6 { @apply font-serif font-bold leading-tight; }
+}
+
+@layer components {
+  .reveal-element {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal-up { transform: translateY(40px); }
+  .reveal-left { transform: translateX(-40px); }
+  .reveal-right { transform: translateX(40px); }
+  .reveal-scale { transform: scale(0.95); }
+  .reveal-element.revealed {
+    opacity: 1;
+    transform: translateY(0) translateX(0) scale(1);
+  }
+
+  .btn-pill {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold transition-all duration-300;
+  }
+  .btn-pill-primary {
+    @apply btn-pill bg-accent text-white hover:bg-accent-dark shadow-[0_0_30px_rgba(96,165,250,0.3)];
+  }
+  .btn-pill-outline {
+    @apply btn-pill bg-white/5 border border-white/15 text-white hover:bg-accent hover:border-accent;
+  }
+
+  .mega-menu-enter {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .mega-menu-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .img-grayscale {
+    @apply grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700;
+  }
+
+  .glass-header {
+    @apply bg-dark-900/70 backdrop-blur-xl border-b border-white/5;
+  }
+}
+
+@layer utilities {
+  .animation-delay-100 { animation-delay: 100ms; }
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-300 { animation-delay: 300ms; }
+  .animation-delay-400 { animation-delay: 400ms; }
+  .animation-delay-500 { animation-delay: 500ms; }
+  .animation-delay-600 { animation-delay: 600ms; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal-element { opacity: 1; transform: none; }
+}

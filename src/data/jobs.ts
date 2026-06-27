@@ -1,0 +1,60 @@
+import { Job } from '@/types'
+
+export const jobs: Job[] = [
+  {
+    title: 'Porteiro',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Controle de acesso, recepção de visitantes e atendimento aos moradores.',
+    platform: 'Catho',
+    url: 'https://www.catho.com.br',
+  },
+  {
+    title: 'Auxiliar de Limpeza',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Limpeza e conservação de áreas comuns de condomínios residenciais.',
+    platform: 'InfoJobs',
+    url: 'https://www.infojobs.com.br',
+  },
+  {
+    title: 'Zelador',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Gestão de manutenção preventiva e corretiva do condomínio.',
+    platform: 'Indeed',
+    url: 'https://www.indeed.com.br',
+  },
+  {
+    title: 'Controlador de Acesso',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Monitoramento de entrance, registro de visitantes e segurança.',
+    platform: 'Gupy',
+    url: 'https://www.gupy.io',
+  },
+  {
+    title: 'Auxiliar Administrativo',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Atendimento ao morador, gestão documental e suporte operacional.',
+    platform: 'Catho',
+    url: 'https://www.catho.com.br',
+  },
+  {
+    title: 'Mensageiro',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Distribuição de correspondências e encomendas nos andares.',
+    platform: 'InfoJobs',
+    url: 'https://www.infojobs.com.br',
+  },
+  {
+    title: 'Oficial de Manutenção',
+    location: 'São Paulo — SP',
+    type: 'CLT',
+    summary: 'Reparos elétricos, hidráulicos e civis em condomínios.',
+    platform: 'Indeed',
+    url: 'https://www.indeed.com.br',
+  },
+]

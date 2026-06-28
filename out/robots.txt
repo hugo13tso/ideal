@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://idealservicos.com.br/sitemap.xml
